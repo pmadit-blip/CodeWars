@@ -1,0 +1,10 @@
+function persistence(num) {
+   let count = 0;
+  while (num >= 10) {
+    num = String(num)
+    .split("")
+    .reduce((product, d) => product * Number(d), 1);
+    count++;
+  }
+  return count;
+}

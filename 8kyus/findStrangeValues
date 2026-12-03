@@ -1,0 +1,5 @@
+function findStrangeValues(){
+    let z = NaN;
+    z === z;
+    return z
+}
